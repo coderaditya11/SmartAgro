@@ -24,6 +24,8 @@ public class SecurityConfig {
                         // public APIs
                         .requestMatchers("/api/crops/**").permitAll()
                         .requestMatchers("/api/machines/**").permitAll()
+                        .requestMatchers("/organic/**").permitAll()
+
 
 
                         .requestMatchers("/api/auth/**").permitAll()
