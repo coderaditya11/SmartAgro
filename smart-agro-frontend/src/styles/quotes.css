@@ -1,0 +1,64 @@
+/* FULL SECTION (different from hero) */
+.quotes-wrapper {
+  background: linear-gradient(to right, #e8f5e9, #f1f8f4);
+  padding: 80px 0;
+}
+
+/* CENTER CONTENT */
+.quotes-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+/* QUOTE BOX */
+.quote-box {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  position: relative;
+  transition: 0.3s;
+  border-left: 6px solid #2e7d32;
+}
+
+/* HOVER EFFECT */
+.quote-box:hover {
+  transform: translateY(-6px);
+}
+
+/* BIG QUOTE SYMBOL */
+.quote-box::before {
+  content: "“";
+  font-size: 60px;
+  color: #a5d6a7;
+  position: absolute;
+  top: 10px;
+  left: 20px;
+}
+
+/* TEXT */
+.quote-text {
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* AUTHOR */
+.quote-author {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #2e7d32;
+  text-align: right;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .quotes-container {
+    grid-template-columns: 1fr;
+  }
+}

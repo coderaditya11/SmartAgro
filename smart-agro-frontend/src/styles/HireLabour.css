@@ -1,0 +1,43 @@
+.search-box input {
+  margin: 5px;
+  padding: 8px;
+}
+
+.search-box button {
+  padding: 8px 15px;
+}
+
+.labour-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.labour-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.labour-card button {
+  margin-top: 10px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  margin: 150px auto;
+  border-radius: 10px;
+}

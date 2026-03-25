@@ -1,0 +1,153 @@
+/* ROOT CONTAINER */
+.organic-container {
+  padding: 80px 30px 40px;
+  background: linear-gradient(to bottom, #f0fff4, #ffffff);
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* HERO */
+.organic-hero {
+  height: 50vh;
+  border-radius: 20px;
+  background-image: url("/Landing_page.jpeg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.organic-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.organic-hero h1 {
+  position: relative;
+  font-size: 40px;
+  z-index: 2;
+}
+
+/* SECTION */
+.organic-section {
+  margin-bottom: 50px;
+}
+
+.organic-section h2 {
+  margin-bottom: 20px;
+}
+
+/* SEARCH */
+.organic-search {
+  margin-bottom: 20px;
+}
+
+.organic-search input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+.organic-search button {
+  padding: 10px 20px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* GRID */
+.organic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.organic-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.organic-card:hover {
+  transform: translateY(-5px);
+}
+
+/* CTA */
+.organic-cta {
+  margin-top: 40px;
+  text-align: center;
+  background: #2ecc71;
+  color: white;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.organic-cta button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: #2ecc71;
+  cursor: pointer;
+}
+
+
+
+/* VIDEO ROW (NETFLIX STYLE) */
+.organic-video-row {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+}
+
+/* hide scrollbar (optional) */
+.organic-video-row::-webkit-scrollbar {
+  display: none;
+}
+
+/* VIDEO CARD */
+.organic-video-card {
+  min-width: 300px;
+  flex: 0 0 auto;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.organic-video-card:hover {
+  transform: scale(1.08);
+}
+
+/* VIDEO */
+.organic-video-card iframe {
+  width: 100%;
+  height: 180px;
+  border: none;
+}
+
+/* TITLE */
+.organic-video-card p {
+  padding: 10px;
+  color: white;
+  font-size: 14px;
+}

@@ -1,0 +1,152 @@
+/* Page background */
+
+.auth-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+   background-image:url("/Landing_page.jpeg");
+  background-size:cover;
+  background-position:center;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+
+/* Form box */
+
+.auth-form{
+  width:360px;
+  padding:35px;
+  background:white;
+  border-radius:12px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  box-shadow:0 12px 25px rgba(0,0,0,0.2);
+  animation:fadeIn 0.4s ease;
+}
+
+
+/* Title */
+
+.auth-form h2{
+  text-align:center;
+  margin-bottom:10px;
+  color:#2c3e50;
+}
+
+
+/* Input fields */
+
+.auth-form input{
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  font-size:14px;
+  outline:none;
+  transition:0.2s;
+}
+
+.auth-form input:focus{
+  border-color:#27ae60;
+  box-shadow:0 0 5px rgba(39,174,96,0.3);
+}
+
+
+/* Button */
+
+.auth-form button{
+  padding:12px;
+  border:none;
+  border-radius:6px;
+  background:#27ae60;
+  color:white;
+  font-size:15px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.25s;
+}
+
+.auth-form button:hover{
+  background:#1e8449;
+  transform:translateY(-1px);
+}
+
+
+/* Role Toggle */
+
+.role-switch{
+  display:flex;
+  gap:10px;
+}
+
+.role-switch button{
+  flex:1;
+  padding:10px;
+  border:none;
+  border-radius:6px;
+  background:#e0e0e0;
+  cursor:pointer;
+  font-weight:500;
+  transition:0.2s;
+}
+
+.role-switch button.active{
+  background:#27ae60;
+  color:white;
+}
+
+.role-switch button:hover{
+  background:#bdbdbd;
+}
+
+
+/* Register button */
+
+.register-btn{
+  margin-top:5px;
+}
+
+
+/* Small links */
+
+.auth-links{
+  text-align:center;
+  font-size:14px;
+}
+
+.auth-links a{
+  color:#27ae60;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.auth-links a:hover{
+  text-decoration:underline;
+}
+
+
+/* Animation */
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+
+/* Responsive */
+
+@media(max-width:480px){
+
+  .auth-form{
+    width:90%;
+    padding:25px;
+  }
+
+}
